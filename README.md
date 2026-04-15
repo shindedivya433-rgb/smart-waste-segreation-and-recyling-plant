@@ -1,0 +1,1 @@
+# smart-waste-segreation-and-recyling-plant
